@@ -25,7 +25,7 @@ interface Developer {
 const abdur: Developer = {
   name: "Abdur Rehman Satti",
   location: "Rawalpindi, Pakistan 🇵🇰",
-  role: "BS Information Technology Student & AI/ML Developer",
+  role: "BS Information Technology Student, AI/ML Developer and Data Scientist",
   focus: [
     "Machine Learning & Data Science (Python, Scikit-learn)",
     "Full-Stack Web Development (Next.js, FastAPI)",
